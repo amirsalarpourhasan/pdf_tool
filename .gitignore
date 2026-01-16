@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+.env
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# App Data - Ignore content but keep folders
+input/*
+output/*
+uploads/*
+
+# IDE / System
+.DS_Store
+.idea/
+.vscode/
+.venv/
